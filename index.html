@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kaizen Soluções - Consultoria para Crescer</title>
+  <style>
+    /* Reset básico */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f9f9f9;
+    }
+
+    /* Header e Navigation */
+    header {
+      background: #0d47a1; /* Azul escuro */
+      color: white;
+      padding: 1rem;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .logo { font-size: 1.8rem; font-weight: bold; }
+    .menu {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+    .menu a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .menu a:hover { color: #bbdefb; }
+
+    /* Mobile menu (hambúrguer simples) */
+    .menu-toggle { display: none; font-size: 2rem; cursor: pointer; }
+
+    /* Hero / Home */
+    #home {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 150px 20px 100px;
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    #home h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+    #home p { font-size: 1.4rem; max-width: 700px; margin: 0 auto 2rem; }
+
+    /* Seções gerais */
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 3rem;
+      font-size: 2.5rem;
+      color: #0d47a1;
+    }
+
+    /* Sobre */
+    #sobre { background: white; }
+
+    /* Serviços */
+    #servicos {
+      background: #f0f4f8;
+    }
+    .servicos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h3 { color: #0d47a1; margin-bottom: 1rem; }
+
+    /* Depoimentos */
+    #depoimentos { background: white; }
+    .depoimentos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+    .depo {
+      background: #f9f9f9;
+      padding: 2rem;
+      border-radius: 10px;
+      font-style: italic;
+      border-left: 5px solid #0d47a1;
+    }
+
+    /* Contato */
+    #contato { background: #0d47a1; color: white; }
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: grid;
+      gap: 1.5rem;
+    }
+    input, textarea {
+      padding: 1rem;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    button {
+      background: #bbdefb;
+      color: #0d47a1;
+      border: none;
+      padding: 1rem;
+      font-size: 1.2rem;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover { background: white; }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      .menu { display: none; flex-direction: column; position: absolute; top: 70px; left: 0; width: 100%; background: #0d47a1; padding: 1rem 0; }
+      .menu.active { display: flex; }
+      .menu-toggle { display: block; }
+      #home h1 { font-size: 2.5rem; }
+      #home { padding: 120px 15px 80px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header + Navigation -->
+  <header>
+    <nav>
+      <div class="logo">Kaizen Soluções</div>
+      <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <div class="menu-toggle" onclick="document.querySelector('.menu').classList.toggle('active')">☰</div>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home">
+    <h1>Transforme seu negócio com estratégia e resultados</h1>
+    <p>Consultoria especializada em crescimento sustentável para micro, pequenas e médias empresas. Ajudamos você a alcançar o próximo nível.</p>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p style="max-width:800px; margin:0 auto; text-align:center; font-size:1.2rem;">
+      Somos uma equipe de especialistas com mais de 10 anos de experiência em gestão, marketing digital e otimização de processos. Nossa missão é ajudar empresas como a sua a crescer de forma inteligente, sem desperdício de recursos.
+    </p>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="servicos-grid">
+      <div class="card">
+        <h3>Consultoria Estratégica</h3>
+        <p>Planejamento personalizado para aumentar vendas e reduzir custos.</p>
+      </div>
+      <div class="card">
+        <h3>Marketing Digital</h3>
+        <p>Gestão de redes sociais, Google Ads e SEO para atrair mais clientes.</p>
+      </div>
+      <div class="card">
+        <h3>Treinamentos e Mentoria</h3>
+        <p>Cursos e acompanhamento para sua equipe performar melhor.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section id="depoimentos">
+    <h2>O que nossos clientes dizem</h2>
+    <div class="depoimentos-grid">
+      <div class="depo">
+        <p>"A Kaizen mudou completamente nossa forma de vender online. Recomendo!"</p>
+        <p><strong>- Maria Silva, Loja Virtual</strong></p>
+      </div>
+      <div class="depo">
+        <p>"A consultoria foi essencial para dobrarmos nosso faturamento em 6 meses."</p>
+        <p><strong>- João Pereira, Empresa de Serviços</strong></p>
+      </div>
+      <div class="depo">
+        <p>"Profissionalismo e resultados reais. Melhor investimento que fizemos."</p>
+        <p><strong>- Ana Costa, Startup Tech</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato">
+    <h2>Fale Conosco</h2>
+    <form>
+      <input type="text" placeholder="Seu Nome" required>
+      <input type="email" placeholder="Seu E-mail" required>
+      <input type="tel" placeholder="Seu Telefone" required>
+      <textarea rows="6" placeholder="Sua mensagem..." required></textarea>
+      <button type="submit">Enviar Mensagem</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Kaizen Soluções. Todos os direitos reservados.</p>
+    <p>Feito com dedicação para o curso de Engenharia de Prompt</p>
+  </footer>
+
+</body>
+</html>
